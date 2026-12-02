@@ -23,6 +23,7 @@ data/
 config.php
 .htaccess
 .env
+redirects.yaml
 
 # Skip MarkdownMaster CMS base application
 app/
