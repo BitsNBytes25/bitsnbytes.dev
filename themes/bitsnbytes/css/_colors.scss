@@ -25,6 +25,8 @@ $color-text-dark: #9CA3AF;
 /* highlight color for accents */
 $color-highlight: #8B5CF6; // Default purple
 //$color-highlight: #f89b59; // Halloween
+$color-cta: #5a8c32;
+$color-button: #482c88;
 $color-bg-1: #002d39;
 $color-bg-2: #223215;
 
@@ -61,4 +63,12 @@ $color-bg-2: #223215;
 	/* Colors for content boxes within the body */
 	--color-content-box-background: #{color.change($color-background, $alpha: .4)};
 	--color-content-box-border: #{$color-background-dark};
+
+	--color-button: #{$color-text-dim};
+	--color-bg-button: #{$color-button};
+	--color-bg-button-hover: #{$color-highlight};
+
+	--color-cta: #{$color-text};
+	--color-bg-cta: #{$color-cta};
+	--color-bg-cta-hover: #{color.adjust($color-cta, $lightness: 10)};
 }

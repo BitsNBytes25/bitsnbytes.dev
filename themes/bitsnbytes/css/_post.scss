@@ -154,6 +154,17 @@
 	text-align: center;
 	/*border-bottom: 1px solid rgb(var(--rgb-background-dark));*/
 	margin-bottom: 1rem;
+
+	a.button {
+		font-size: 1.1rem;
+		color: var(--color-cta);
+		background-color: var(--color-bg-cta);
+		padding: 1rem 2rem;
+
+		&:hover {
+			background-color: var(--color-bg-cta-hover);
+		}
+	}
 }
 
 .page-posts-single .post-sidebar .post-review {
@@ -282,6 +293,12 @@
 	line-height: 1rem;
 	color: var(--color-text-dark);
 	margin: 0;
+}
+
+@media (min-width: 1024px) {
+	.post-sidebar {
+		margin-top: 10rem;
+	}
 }
 
 /** </editor-fold> **/

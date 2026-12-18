@@ -64,11 +64,7 @@
 
 		</article>
 		<aside class="post-sidebar">
-			<!-- Author Block -->
-			<% if(data.author) { %>
-				<h2>About the Author</h2>
-				<cms-author author="<%= data.author %>" layout="widgets/author-embed"><%= data.author %></cms-author>
-			<% } %>
+
 
 			<!-- Call to Action Buttons -->
 			<% if (data.cta && Array.isArray(data.cta)) { %>
@@ -209,11 +205,17 @@
 
 			<section class="sponsor">
 				<h2 class="related-posts-header">Sponsor Spot</h2>
-				<cms-pagelist type="sponsors" sort="random" limit="1" layout="widgets/sponsor-sidebar"></cms-pagelist>
+				<cms-pagelist type="sponsors" related="this" sort="random" limit="1" ensure-one="1" layout="widgets/sponsor-sidebar"></cms-pagelist>
 			</section>
 
-			<h2>Newsletter Signup</h2>
-			<div class="ml-embedded" data-form="HhxqlW"></div>
+			<!-- Author Block -->
+			<% if(data.author) { %>
+			<h2>About the Author</h2>
+			<cms-author author="<%= data.author %>" layout="widgets/author-embed"><%= data.author %></cms-author>
+			<% } %>
+
+			<!--<h2>Newsletter Signup</h2>
+			<div class="ml-embedded" data-form="HhxqlW"></div>-->
 		</aside>
 	</div>
 
