@@ -82,5 +82,6 @@ return [
         'fslightbox' => [],
         'cms-pagination' => [],
         'offline-notification' => [],
+		'schemaorg' => [],
 	],
 ];
